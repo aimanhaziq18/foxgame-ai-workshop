@@ -1,0 +1,5 @@
+{
+  "name": "Fox Parkour Escape",
+  "description": "A 2D platformer where you play as a fox, jumping through levels, collecting diamonds, and defeating enemies to escape.",
+  "requestFramePermissions": []
+}
